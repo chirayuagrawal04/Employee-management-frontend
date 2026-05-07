@@ -1,0 +1,316 @@
+/* Timesheet Admin Dashboard Styles */
+
+.ts-admin-dashboard {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+  font-family: "Poppins", sans-serif;
+}
+
+.ts-admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #332771;
+  padding-bottom: 15px;
+}
+
+.ts-admin-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #332771;
+  margin: 0;
+}
+
+.ts-admin-controls {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.ts-admin-controls button {
+  background: #332771;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.ts-admin-controls button:hover {
+  background: #2a1f5e;
+}
+
+.ts-admin-controls span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  min-width: 150px;
+  text-align: center;
+}
+
+.ts-admin-filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.ts-admin-filters label {
+  font-weight: 500;
+  color: #333;
+}
+
+.ts-admin-filters select {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.ts-admin-loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 16px;
+  color: #666;
+}
+
+.ts-admin-table-container {
+  overflow-x: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ts-admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.ts-admin-table thead {
+  background: #332771;
+  color: white;
+}
+
+.ts-admin-table th {
+  padding: 15px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ts-admin-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.ts-admin-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.employee-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.employee-info small {
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.task-details {
+  max-width: 250px;
+  word-wrap: break-word;
+  color: #555;
+}
+
+.ts-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  min-width: 80px;
+}
+
+.badge-draft {
+  background: #e8e8e8;
+  color: #666;
+}
+
+.badge-submitted {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.badge-approved {
+  background: #d4edda;
+  color: #155724;
+}
+
+.badge-rejected {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+.ts-admin-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ts-admin-actions button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-approve {
+  background: #28a745;
+  color: white;
+}
+
+.btn-approve:hover {
+  background: #218838;
+}
+
+.btn-reject {
+  background: #dc3545;
+  color: white;
+}
+
+.btn-reject:hover {
+  background: #c82333;
+}
+
+.btn-view {
+  background: #007bff;
+  color: white;
+}
+
+.btn-view:hover {
+  background: #0056b3;
+}
+
+.ts-admin-no-data {
+  text-align: center;
+  padding: 40px !important;
+  color: #999;
+}
+
+/* Modal Styles */
+.ts-admin-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.ts-admin-modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  min-width: 400px;
+  max-width: 500px;
+}
+
+.ts-admin-modal-content h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #332771;
+  font-size: 18px;
+}
+
+.ts-admin-modal-content textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.ts-admin-modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: flex-end;
+}
+
+.btn-confirm {
+  background: #dc3545;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-confirm:hover {
+  background: #c82333;
+}
+
+.btn-cancel {
+  background: #6c757d;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-cancel:hover {
+  background: #5a6268;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .ts-admin-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .ts-admin-table {
+    font-size: 12px;
+  }
+
+  .ts-admin-table th,
+  .ts-admin-table td {
+    padding: 8px 10px;
+  }
+
+  .task-details {
+    max-width: 150px;
+  }
+
+  .ts-admin-modal-content {
+    min-width: 90%;
+    max-width: 90%;
+  }
+}
